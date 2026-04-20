@@ -10,9 +10,9 @@ function greet(){
 greet()
 
 function farewell(name){
-    console.log("see you again" +  name)
+    console.log("see you again, Aaron")
 }
-farewell (" Aaron ")
+farewell()
 // parameters are expected values
 // argument are the values themselves
 
